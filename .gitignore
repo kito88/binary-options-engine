@@ -1,0 +1,13 @@
+# Pastas do Node (Frontend)
+node_modules/
+dist/
+
+# Pastas do .NET (Backend)
+bin/
+obj/
+.vs/
+.vscode/
+
+# Arquivos de log e sistema
+*.log
+.DS_Store
